@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-bzpr30.salamkita.shop/sitemap.xml
